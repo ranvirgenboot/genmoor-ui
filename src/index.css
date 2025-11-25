@@ -1,0 +1,455 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+button {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: bold;
+}
+
+/* Keep buttons/inputs inside table containers neutral */
+.table-container button,
+.table-container .p-button,
+.table-container .p-selectbutton .p-button,
+.table-container .p-paginator .p-button,
+.table-container .p-paginator .p-link,
+.table-container .p-dropdown .p-dropdown-trigger {
+  background: #ffffff !important;
+  color: #10293a !important;
+  border: 1px solid #d5e1ea !important;
+  box-shadow: none !important;
+}
+
+.table-container .p-button:disabled,
+.table-container button:disabled {
+  opacity: 0.5 !important;
+}
+
+.table-container input,
+.table-container .p-inputtext,
+.table-container .p-input-icon-left .p-inputtext {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #d5e1ea !important;
+}
+
+.p-paginator,
+.p-paginator .p-paginator-pages .p-paginator-page,
+.p-paginator .p-paginator-first,
+.p-paginator .p-paginator-prev,
+.p-paginator .p-paginator-next,
+.p-paginator .p-paginator-last {
+  background: #ffffff;
+  color: #10293a;
+  border: 1px solid #d5e1ea;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page {
+  margin: 0 2px;
+  min-width: 36px;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight,
+.p-paginator .p-paginator-first.p-highlight,
+.p-paginator .p-paginator-prev.p-highlight,
+.p-paginator .p-paginator-next.p-highlight,
+.p-paginator .p-paginator-last.p-highlight {
+  background: var(--app-gradient);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.neutral-select .p-button {
+  background: #ffffff !important;
+  color: #10293a !important;
+  border: 1px solid #d5e1ea !important;
+  box-shadow: none !important;
+}
+
+.neutral-select .p-button.p-highlight {
+  background: var(--app-gradient) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+.bg-theme-gradient {
+  background: var(--app-gradient);
+}
+
+.text-theme-accent {
+  color: var(--app-accent);
+}
+
+.border-theme-accent {
+  border-color: var(--app-accent);
+}
+
+.p-dialog {
+  border-radius: 10px;
+  border: 2px solid #f5efef;
+  overflow: hidden;
+}
+
+.p-button.p-component {
+  border: none;
+}
+
+.p-customHighlight {
+  background-color: #ffffff !important;
+  color: black !important;
+  border: none;
+}
+.p-highlight.under30 {
+  color: black !important;
+}
+.under30 {
+  background-color: #a32f2f !important;
+  color: rgb(247, 245, 245) !important;
+  border: 2px solid #f5efef;
+}
+.selectButton .p-customHighlight {
+  background-color: #0098ff !important;
+  box-shadow: none;
+  color: white !important;
+}
+.selectButtons .p-customHighlight {
+  background: var(--app-gradient) !important;
+  box-shadow: none;
+  color: white !important;
+}
+
+* input {
+  box-shadow: none !important;
+  padding-left: 0.2em;
+  color: black !important;
+  width: 300px;
+}
+
+.headerClass {
+  background-color: black;
+}
+
+/* searchDataTable */
+
+.p-datatable .p-datatable-tbody > tr {
+  background: #ffffff;
+}
+.p-datatable .p-datatable-tbody > tr > td {
+  border: none;
+  border-width: none;
+}
+
+/* GenMoor unified table header (top) gradient and body colors */
+.gm-table-top {
+  padding: 0.6rem 1rem;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  font-weight: 700;
+  color: white;
+}
+
+/* Ensure text in gradient header is white and visible */
+.gm-table-top span,
+.gm-table-top h1,
+.gm-table-top h2,
+.gm-table-top h3,
+.gm-table-top h4,
+.gm-table-top h5,
+.gm-table-top h6 {
+  color: white !important;
+}
+
+/* Keep table header container transparent so gradient bars (gm-table-top) show */
+.gm-datatable .p-datatable-header {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Default column-header styling: white background + black text */
+.gm-datatable .p-datatable-thead > tr > th {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-bottom: 1px solid #d5e1ea !important;
+}
+
+/* Enforce white background and black text for table body rows (override inline styles) */
+.gm-datatable .p-datatable-tbody > tr,
+.gm-datatable .p-datatable-tbody > tr > td {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+.gm-datatable .p-datatable-emptymessage {
+  background: #ffffff !important;
+  color: #000000 !important;
+}
+
+/* Keep non-gm tables with their original styling */
+.p-datatable-thead > th {
+  background: #ffffff;
+}
+
+.p-datatable-emptymessage {
+  background: #ffffff;
+}
+/* 
+.p-inputswitch-slider{
+  background-color: green;
+} */
+
+.p-inputtext::placeholder {
+  color: #a4a4a4 !important;
+}
+
+#placeholderText::placeholder {
+  color: #ffffff !important;
+}
+
+#placeholderText {
+  color: #ffffff !important;
+}
+
+#calender::placeholder {
+  color: black;
+}
+#stateDropdown span {
+  font-size: 13px !important;
+}
+
+/* .p-datatable .p-datatable-tbody > tr :first-child{
+  padding-top: 0;
+} */
+
+.p-component,
+.p-component * {
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+.custom-dropdown-disabled {
+  cursor: not-allowed !important;
+}
+
+.p-datatable .p-datatable-header {
+  background-color: white;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background-color: #10293a !important;
+  /* width: 18rem !important; */
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: none;
+  text-align: center;
+  width: 40px !important;
+  height: 24px;
+  font:
+    20px/24px Tahoma,
+    Verdana,
+    sans-serif !important;
+  color: white !important;
+  text-decoration: none;
+  background: transparent;
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+.p-dropdown-label.p-inputtext {
+  color: #000000 !important;
+}
+
+.p-calendar .p-inputtext {
+  border: none;
+}
+
+.p-datepicker {
+  background-color: #ffffff;
+  border-radius: 11px;
+  .p-customHighlight {
+    background-color: #0098ff !important;
+    color: white !important;
+  }
+}
+
+.p-datepicker .p-datepicker-header {
+  padding: 0.5rem;
+  color: #495057;
+  background: #ffffff;
+  font-weight: 800;
+  margin: 0;
+  border-bottom: 0px solid #dee2e6;
+  border-top-right-radius: 3px;
+  border-top-left-radius: 3px;
+}
+
+.p-datepicker:not(.p-datepicker-inline) {
+  background: #ffffff;
+}
+.p-datepicker .p-datepicker-header:not(.p-datepicker-inline) {
+  background: #ffffff;
+}
+
+/* .p-customHighlight {
+  color: #FFFFFF !important;
+} */
+/* .p-datepicker {
+  padding: 0.5rem;
+  background: #ffffff;
+  color: #495057;
+  border: 1px solid #ced4da;
+  border-radius: 11px;
+  background-color: #f7fafc; */
+
+.custom-checkbox-container {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  font-size: 22px;
+  user-select: none;
+}
+
+.custom-checkbox-input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.custom-checkbox {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 22px;
+  width: 22px;
+  background-color: #fff;
+  border: 1px solid #d5e1ea;
+  border-radius: 5px;
+}
+
+.custom-checkbox-container input:checked ~ .custom-checkbox {
+  background-color: #2196f3; /* Change to the color you prefer */
+}
+
+.custom-checkbox:after {
+  content: '';
+  position: absolute;
+  display: none;
+}
+
+.custom-checkbox-container input:checked ~ .custom-checkbox:after {
+  display: block;
+}
+
+.custom-checkbox-container .custom-checkbox:after {
+  left: 8px;
+  top: 4px;
+  width: 6px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+.p-password-input.p-inputtext.p-component {
+  border: none !important;
+  height: 57px;
+  width: 380px;
+  margin-right: 60px;
+  margin-left: -8px;
+  font-size: 14px;
+}
+
+.p-inputtext {
+  font-size: 0.8rem;
+}
+
+.flex-grow {
+  flex-grow: 1;
+}
+
+.overflow-auto {
+  overflow: auto;
+}
+
+.h-full {
+  height: 100%;
+}
+
+/* .items-center {
+  align-items: baseline;
+} */
+
+.mt-auto {
+  margin-top: auto;
+}
+
+.blur-screen {
+  filter: blur(5px);
+}
+
+/* ::-webkit-scrollbar {
+  width: 30px;
+  height: 4px;
+  margin-top: 20rem;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--app-gradient);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--app-gradient);
+} */
+
+.p-component.p-component * {
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+input:hover {
+  border-color: #d5e1ea !important;
+}
+
+input:focus {
+  border-color: #d5e1ea !important; /* Replace with your desired border color */
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 400px; /* Default height */
+  resize: both; /* Allow both horizontal and vertical resizing */
+  overflow: auto;
+}
+
+.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+/* CustomModal.css */
+.custom-modal {
+  z-index: 1000001 !important;
+}

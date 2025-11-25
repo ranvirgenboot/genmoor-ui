@@ -1,0 +1,9 @@
+/* .table-container {
+  scrollbar-width:thin;
+  scrollbar-color: var(--app-accent) white;
+} */
+
+.p-datatable .p-datatable-tbody > tr :first-child {
+  padding-top: 0;
+  text-align: center;
+}
